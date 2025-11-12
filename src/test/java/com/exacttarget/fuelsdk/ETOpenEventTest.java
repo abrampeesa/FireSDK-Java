@@ -5,6 +5,10 @@
  */
 package com.exacttarget.fuelsdk;
 
+import com.globetrotter.firesdk.ETClient;
+import com.globetrotter.firesdk.ETResponse;
+import com.globetrotter.firesdk.ETSdkException;
+import com.globetrotter.firesdk.ETUnsubEvent;
 import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;
@@ -13,7 +17,7 @@ import org.junit.Test;
 import static org.junit.Assert.*;
 
 public class ETOpenEventTest {
-    private ETClient client = null;    
+    private ETClient client = null;
     
     public ETOpenEventTest() throws ETSdkException {
         client = new ETClient("fuelsdk.properties");

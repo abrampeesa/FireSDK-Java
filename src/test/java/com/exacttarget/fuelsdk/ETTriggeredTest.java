@@ -10,10 +10,11 @@ import java.util.logging.Logger;
 import java.util.UUID;
 
 import com.exacttarget.fuelsdk.internal.*;
-import com.exacttarget.fuelsdk.annotations.*;
-import java.util.*;
+
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
+
+import com.globetrotter.firesdk.*;
 import org.junit.BeforeClass;
 import org.junit.FixMethodOrder;
 import org.junit.Test;

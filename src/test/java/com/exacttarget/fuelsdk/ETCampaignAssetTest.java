@@ -6,8 +6,8 @@
 package com.exacttarget.fuelsdk;
 
 import java.util.*;
-import java.util.logging.Level;
-import java.util.logging.Logger;
+
+import com.globetrotter.firesdk.*;
 import org.junit.*;
 import org.junit.runners.*;
 import static org.junit.Assert.*;

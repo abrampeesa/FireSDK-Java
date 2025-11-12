@@ -5,6 +5,9 @@
  */
 package com.exacttarget.fuelsdk;
 
+import com.globetrotter.firesdk.ETClient;
+import com.globetrotter.firesdk.ETDataExtract;
+import com.globetrotter.firesdk.ETSdkException;
 import com.exacttarget.fuelsdk.internal.ExtractOptions;
 import com.exacttarget.fuelsdk.internal.ExtractParameter;
 import com.exacttarget.fuelsdk.internal.ExtractRequest;
@@ -13,10 +16,6 @@ import com.exacttarget.fuelsdk.internal.ExtractResponseMsg;
 import com.exacttarget.fuelsdk.internal.ExtractResult;
 import com.exacttarget.fuelsdk.internal.Soap;
 import java.text.SimpleDateFormat;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Calendar;
-import java.util.Iterator;
 import java.util.UUID;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;

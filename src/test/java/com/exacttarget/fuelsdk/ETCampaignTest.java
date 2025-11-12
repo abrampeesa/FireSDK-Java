@@ -8,6 +8,7 @@ package com.exacttarget.fuelsdk;
 import java.util.*;
 //import com.exacttarget.fuelsdk.annotations.*;
 
+import com.globetrotter.firesdk.*;
 import org.junit.*;
 import org.junit.runners.*;
 import static org.junit.Assert.*;

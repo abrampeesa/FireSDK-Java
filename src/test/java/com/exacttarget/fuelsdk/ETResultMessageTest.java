@@ -7,6 +7,11 @@ package com.exacttarget.fuelsdk;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
+
+import com.globetrotter.firesdk.ETClient;
+import com.globetrotter.firesdk.ETResponse;
+import com.globetrotter.firesdk.ETResultMessage;
+import com.globetrotter.firesdk.ETSdkException;
 import org.junit.BeforeClass;
 import org.junit.Test;
 

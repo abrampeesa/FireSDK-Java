@@ -5,6 +5,10 @@
  */
 package com.exacttarget.fuelsdk;
 
+import com.globetrotter.firesdk.ETClient;
+import com.globetrotter.firesdk.ETResponse;
+import com.globetrotter.firesdk.ETSdkException;
+import com.globetrotter.firesdk.ETUnsubEvent;
 import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;

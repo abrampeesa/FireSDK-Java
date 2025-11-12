@@ -5,6 +5,7 @@
  */
 package com.exacttarget.fuelsdk;
 
+import com.globetrotter.firesdk.*;
 import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;

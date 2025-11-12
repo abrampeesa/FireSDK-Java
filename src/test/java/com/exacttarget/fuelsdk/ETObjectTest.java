@@ -37,7 +37,8 @@ package com.exacttarget.fuelsdk;
 import java.util.Date;
 import java.util.List;
 
-import org.junit.Assume;
+import com.globetrotter.firesdk.ETApiObject;
+import com.globetrotter.firesdk.ETSdkException;
 import org.junit.BeforeClass;
 import org.junit.Test;
 import static org.junit.Assert.assertEquals;

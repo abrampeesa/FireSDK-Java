@@ -5,6 +5,7 @@
  */
 package com.exacttarget.fuelsdk;
 
+import com.globetrotter.firesdk.*;
 import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;
@@ -14,7 +15,7 @@ import static org.junit.Assert.*;
 
 
 public class ETSentEventTest {
-    private ETClient client = null;    
+    private ETClient client = null;
     private String email = "smunuswami@salesforce.com";
     
     public ETSentEventTest() throws ETSdkException {

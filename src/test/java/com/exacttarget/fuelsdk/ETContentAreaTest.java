@@ -6,6 +6,8 @@
 package com.exacttarget.fuelsdk;
 
 import java.util.UUID;
+
+import com.globetrotter.firesdk.*;
 import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;
@@ -24,7 +26,7 @@ public class ETContentAreaTest {
     private String caname = "2b4167b4-b61b-4f42-9f44-8b5c06a1ffa8";
     private String nameCreate = "";
     
-    public ETContentAreaTest() throws ETSdkException{
+    public ETContentAreaTest() throws ETSdkException {
         client = new ETClient("fuelsdk.properties");
         //unique = UUID.randomUUID().toString();        
     }

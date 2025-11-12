@@ -38,6 +38,7 @@ import java.lang.reflect.Field;
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 
+import com.globetrotter.firesdk.*;
 import com.google.gson.JsonObject;
 import org.junit.BeforeClass;
 import org.junit.Test;

@@ -36,7 +36,7 @@ package com.exacttarget.fuelsdk;
 
 import java.util.List;
 
-import org.junit.Assume;
+import com.globetrotter.firesdk.*;
 import org.junit.BeforeClass;
 import org.junit.FixMethodOrder;
 import org.junit.Test;
@@ -47,7 +47,7 @@ import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 
-import static com.exacttarget.fuelsdk.ETResult.Status.OK;
+import static com.globetrotter.firesdk.ETResult.Status.OK;
 import com.exacttarget.fuelsdk.internal.Attribute;
 import java.util.UUID;
 

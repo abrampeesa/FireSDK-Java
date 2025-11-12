@@ -34,7 +34,8 @@
 
 package com.exacttarget.fuelsdk;
 
-import org.junit.Assume;
+import com.globetrotter.firesdk.ETConfiguration;
+import com.globetrotter.firesdk.ETSdkException;
 import org.junit.BeforeClass;
 import org.junit.FixMethodOrder;
 import org.junit.Test;
