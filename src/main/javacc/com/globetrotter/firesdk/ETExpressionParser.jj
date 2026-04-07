@@ -38,7 +38,7 @@ options
 }
 
 PARSER_BEGIN(ETExpressionParser)
-package com.exacttarget.fuelsdk;
+package com.globetrotter.firesdk;
 
 import org.apache.log4j.Logger;
 

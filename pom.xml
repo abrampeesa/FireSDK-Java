@@ -124,16 +124,10 @@
             <version>${gson.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-api</artifactId>
-            <version>${junit.version}</version>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
             <scope>test</scope>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.hamcrest</groupId>
-                    <artifactId>hamcrest-core</artifactId>
-                </exclusion>
-            </exclusions>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
@@ -268,7 +262,7 @@
                             <goal>wsdl2java</goal>
                         </goals>
                         <configuration>
-                            <fork>true</fork>
+                            <fork>false</fork>
                             <sourceRoot>${project.build.directory}/generated-sources/cxf</sourceRoot>
 
                             <additionalJvmArgs>
@@ -291,9 +285,7 @@
                                     <extraargs>
                                         <extraarg>-client</extraarg>
                                         <extraarg>-p</extraarg>
-                                        <extraarg>com.globetrotter.firesdk.internal</extraarg>
-                                        <extraarg>-fe</extraarg>
-                                        <extraarg>jaxws21</extraarg>
+                                        <extraarg>com.exacttarget.fuelsdk.internal</extraarg>
                                         <extraarg>-xjc-enableIntrospection</extraarg>
                                         <extraarg>-xjc-Xts</extraarg>
                                     </extraargs>
@@ -303,6 +295,16 @@
                     </execution>
                 </executions>
                 <dependencies>
+                    <dependency>
+                        <groupId>org.apache.cxf</groupId>
+                        <artifactId>cxf-rt-frontend-jaxws</artifactId>
+                        <version>${cxf.version}</version>
+                    </dependency>
+                    <dependency>
+                        <groupId>org.apache.cxf</groupId>
+                        <artifactId>cxf-rt-transports-http</artifactId>
+                        <version>${cxf.version}</version>
+                    </dependency>
                     <dependency>
                         <groupId>org.apache.cxf.xjcplugins</groupId>
                         <artifactId>cxf-xjc-ts</artifactId>
